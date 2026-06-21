@@ -1,0 +1,16 @@
+review,sentiment,cleaned_review,polarity_score,vader_sentiment,vader_score
+This product is amazing and works perfectly,Positive,this product is amazing and works perfectly,0.8,Positive,0.84
+"Terrible quality, broke after one day",Negative,terrible quality broke after one day,-1.0,Negative,-0.71
+"Good value for money, happy with purchase",Positive,good value for money happy with purchase,0.75,Positive,0.84
+"Very disappointed, not as described",Negative,very disappointed not as described,-0.975,Negative,-0.526
+"Excellent product, highly recommend",Positive,excellent product highly recommend,0.58,Positive,0.757
+"Worst purchase ever, complete waste of money",Negative,worst purchase ever complete waste of money,-0.367,Negative,-0.784
+"Pretty good, does what it says",Positive,pretty good does what it says,0.475,Positive,0.727
+Outstanding quality and fast delivery,Positive,outstanding quality and fast delivery,0.35,Positive,0.612
+Not happy with this at all,Negative,not happy with this at all,-0.4,Negative,-0.459
+"Great product, will buy again",Positive,great product will buy again,0.8,Positive,0.625
+Super fast shipping and great quality,Positive,super fast shipping and great quality,0.444,Positive,0.84
+Product stopped working after a week,Neutral,product stopped working after a week,0.0,Negative,-0.226
+"Absolutely love this, perfect gift",Positive,absolutely love this perfect gift,0.75,Positive,0.92
+"Do not buy this, total scam",Neutral,do not buy this total scam,0.0,Negative,-0.572
+Decent product for the price,Positive,decent product for the price,0.167,Neutral,0.0
